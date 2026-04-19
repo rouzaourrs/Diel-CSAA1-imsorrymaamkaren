@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Page title -->
+    <title>One World, Equal Chances</title>
+    <link rel="stylesheet" href="style.css"> <!-- LINK CSS STYLESHEET -->
+</head>
+
+<body>
+    <script src="script.js"></script>
+<h2>𑣲⋆｡˚ One World, Equal Chances</h2>
+<p>Join our outreach and advocacy program for equality, inclusion, and equal opportunities for all.</p>
+
+<form onsubmit="return validateForm()">
+
+    <h3>Basic Information</h3>
+
+    <!-- Full name input -->
+    Full Name:
+    <input type="text" id="fullName" onblur="validateForm()">
+    <span id="nameError"></span>
+    <br><br>
+
+    <!-- Birthdate input -->
+    Birthdate:
+    <input type="date" id="birthdate">
+    <span id="birthError"></span>
+    <br><br>
+
+    <!-- Gender selection buttons -->
+    Gender:
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <span id="sexError"></span>
+    <br><br>
+
+    <!-- Email input -->
+    Email: 
+    <input type="email" id="email">
+    <span id="emailError"></span>
+    <br><br>  
+
+    <!-- Contact number input -->
+    Contact Number:
+    <input type="text" id="contact"> 
+    <span id="contactError"></span>
+    <br><br>
+
+    <h3>Account Information</h3>
+
+    <!-- Username input -->
+    Username:    
+    <input type="text" id="username" onblur="validateForm()">
+    <span id="usernameError"></span>
+    <br><br>
+
+    <!-- Password input -->
+    Password: 
+    <input type="password" id="password">
+    <span id="passwordError"></span>
+    <br><br>
+
+     <!-- Confirm password input -->
+    Confirm Password:
+    <input type="password" id="confirmPassword">
+    <span id="confirmError"></span>
+    <br><br>
+
+    <h3>Participation Preferences</h3>
+
+    <!-- Dropdown for advocacy area -->
+    Which advocacy area would you like to support?
+    <br>
+    <select id="outreachType">
+        <option value="">-- choose --</option>
+        <option value="education">Equal Education</option>
+        <option value="gender">Gender Equality</option>
+        <option value="inclusion">Community Inclusion</option>
+    </select>
+    <span id="outreachError"></span>
+    <br><br>
+
+    <!-- Checkbox group for causes -->
+    What equality causes would you like to support?
+    <div class="checkbox-group">
+        <label><input type="checkbox" name="causes" value="education"> Equal Access to Education</label>
+        <label><input type="checkbox" name="causes" value="gender"> Gender Equality</label>
+        <label><input type="checkbox" name="causes" value="antiDiscrimination"> Anti-Discrimination Campaigns</label>
+        <label><input type="checkbox" name="causes" value="inclusion"> Community Inclusion Programs</label>
+    </div>
+    <span id="causesError"></span>
+
+    <br><br>
+
+    <!--  buttons for availability -->
+    How often are you willing to participate?
+    <div class="radio-group">
+        <label><input type="radio" name="availability" value="weekly"> Weekly</label>
+        <label><input type="radio" name="availability" value="monthly"> Monthly</label>
+        <label><input type="radio" name="availability" value="occasionally"> Occasionally</label>
+    </div>
+    <span id="availabilityError"></span>
+
+    <br><br>
+
+    <!-- Submit button -->
+    <input type="submit" value="Join the Movement">
+
+</form>
+    <!-- Success message will appear here -->
+    <p id="successMessage"></p>
+    
+    <!-- Link back to homepage -->
+    <p><a href="#">Back to Homepage</a></p>
+
+
+</body>
+</html>
